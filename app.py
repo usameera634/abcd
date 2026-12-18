@@ -699,13 +699,13 @@ if st.session_state.active_page == "Home":
             <div class="detail-panel">
                 <h3> Project Details</h3>
                 <p>
-                    📚 Legal Documents: 40<br>
-                    🧩 Processed Chunks: {len(chunks):,}<br>
-                    🗄️ Vector Database: Qdrant<br>
-                    🔎 Retrieval: Dense + BM25<br>
-                    🔄 Ranking: Cross-Encoder<br>
-                    🤖 AI Model: {GEMINI_MODEL}<br>
-                    🖥️ Framework: Streamlit
+                     Legal Documents: 40<br>
+                     Processed Chunks: {len(chunks):,}<br>
+                     Vector Database: Qdrant<br>
+                     Retrieval: Dense + BM25<br>
+                     Ranking: Cross-Encoder<br>
+                     AI Model: {GEMINI_MODEL}<br>
+                     Framework: Streamlit
                 </p>
             </div>
             """
