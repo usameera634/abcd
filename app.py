@@ -787,7 +787,7 @@ for message in st.session_state.messages:
                         st.divider()
 chat_query = st.chat_input("💬 Ask about refunds, online fraud, defective products, or consumer rights..."
 )
-    queued_query = st.session_state.selected_question
+        queued_query = st.session_state.selected_question
     st.session_state.selected_question = None
 
     query = chat_query or queued_query
