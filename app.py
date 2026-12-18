@@ -595,7 +595,8 @@ Provide a clear and helpful answer.
         contents=prompt,
     )
 
-    return response.text or "I could not generate an answer. Please try again."
+    return response.text or "I could not generate an answer. Please try again.
+    """
 
 
 # ============================================================
