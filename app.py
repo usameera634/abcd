@@ -801,12 +801,22 @@ for message in st.session_state.messages:
                         st.markdown(f"*Document:* {result['source']}")
                         st.write(result["text"][:1200])
                         st.divider()
-chat_query = st.chat_input("Ask your consumer rights question here...")
+
+# GET USER QUESTION
+
+if "selected_question" not in st.session_state:
+    st.session_state.selected_question = None
+
+chat_query = st.chat_input(
+    "Type your consumer complaint here...",
+    key="consumer_chat_input"
+)
+
 queued_query = st.session_state.selected_question
 st.session_state.selected_question = None
 
-query = chat_query or queued_query
-
+# Prioritize questions typed by users
+query = (chat_query or queued_query or "").strip()
    
 
     # ========================================================
