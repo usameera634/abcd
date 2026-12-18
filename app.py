@@ -627,7 +627,7 @@ if st.session_state.active_page == "Home":
         render_html(
             """
             <div class="hero">
-                <div class="hero-tag">✨ YOUR DIGITAL CONSUMER RIGHTS COMPANION</div>
+                <div class="hero-tag"> YOUR DIGITAL CONSUMER RIGHTS COMPANION</div>
                 <h1>Your Trusted Guide for Consumer Rights & E-Commerce Safety</h1>
                 <p>
                     Understand your rights, explore legal information and get practical
