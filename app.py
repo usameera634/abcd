@@ -838,7 +838,7 @@ if query:
     # 17. CLEAR CONVERSATION
     # ========================================================
 
-    if st.button("🗑️ Clear Conversation"):
+if st.button("🗑️ Clear Conversation"):
         clear_chat()
         st.rerun()
 
