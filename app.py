@@ -533,7 +533,7 @@ def generate_answer(query: str, results: list[dict]) -> str:
         for item in results
     )
 
-    prompt = f"""
+   
 SYSTEM_PROMPT = """
 You are an Indian Consumer Rights and E-Commerce
 Protection Advisor.
