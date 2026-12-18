@@ -799,7 +799,7 @@ with col2:
     # ========================================================
 
     st.divider()
-    render_html('<div class="section-heading">💬 Ask Your Consumer Rights Assistant</div>')
+    render_html('<div class="section-heading"> Ask Your Consumer Rights Assistant</div>')
     st.caption("Your questions are answered using retrieved legal documents.")
 
     # ===== NEW PROFESSIONAL CHAT DESIGN =====
@@ -815,10 +815,10 @@ st.markdown("""
 /* Chat message appearance */
 [data-testid="stChatMessage"] {
     background-color: #FFFFFF !important;
-    border: 1px solid #E5E7EB !important;
-    border-radius: 16px !important;
-    padding: 18px !important;
-    margin-bottom: 15px !important;
+    border: solid #E5E7EB !important;
+    border-radius: !important;
+    padding: !important;
+    margin-bottom: !important;
     box-shadow: 0 4px 12px rgba(0,0,0,0.05);
 }
 
