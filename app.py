@@ -533,7 +533,7 @@ def generate_answer(query: str, results: list[dict]) -> str:
         for item in results
     )
 
-   prompt = f"""
+prompt = f"""
 You are an Indian Consumer Rights Advisor.
 
 Answer using the provided legal documents.
