@@ -533,70 +533,22 @@ def generate_answer(query: str, results: list[dict]) -> str:
         for item in results
     )
 
-   
-SYSTEM_PROMPT = """
-You are an Indian Consumer Rights and E-Commerce
-Protection Advisor.
+   prompt = f"""
+You are an Indian Consumer Rights Advisor.
 
-Provide accurate, understandable consumer guidance
-based on relevant Indian government legal documents.
+Answer using the provided legal documents.
 
-For each consumer complaint:
-
-1. Explain the consumer's rights in simple English.
-
-2. Identify relevant laws, sections, and rules.
-
-3. Explain whether the consumer may request a
-   refund, replacement, or compensation.
-
-4. Provide practical steps the consumer can take.
-
-5. Identify the appropriate official complaint portal.
-
-6. Cite the exact legal documents and sections
-   supporting your answer.
-
-7. Distinguish legal entitlements from possible
-   remedies that depend on the facts.
-
-8. Never invent legal sections, deadlines, or rights.
-
-9. Never cite a document unless the relevant
-   provision is present in the provided context.
-
-10. If relevant legal evidence is missing,
-    clearly state that the available documents
-    do not support a reliable answer.
-
-Use this structure:
-
-Consumer Rights
-Applicable Laws
-Recommended Actions
-Official Complaint Resources
-Legal References
-
-Do not automatically guarantee refunds or
-compensation.
-
-Provide legal information, not a definitive
-legal judgment.
-"""
+LEGAL CONTEXT:
+{context}
 
 USER QUESTION:
 {query}
 
-Provide a clear and helpful answer.
-""".strip()
+Explain relevant consumer rights and legal remedies.
+Never invent laws or sections.
+"""
 
-    response = gemini_client.models.generate_content(
-        model=GEMINI_MODEL,
-        contents=prompt,
-    )
-
-    return response.text or "I could not generate an answer. Please try again.
-    """
+   
 
 
 # ============================================================
