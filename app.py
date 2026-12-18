@@ -533,19 +533,23 @@ def generate_answer(query: str, results: list[dict]) -> str:
         for item in results
     )
 
-prompt = f"""
-You are an Indian Consumer Rights Advisor.
+SYSTEM_PROMPT = """
+You are an Indian Consumer Rights and
+E-Commerce Protection Advisor.
 
-Answer using the provided legal documents.
+Answer consumer questions using relevant
+Indian government legal documents.
 
-LEGAL CONTEXT:
-{context}
+Explain:
+1. Consumer rights
+2. Applicable laws and sections
+3. Refund or replacement options
+4. Complaint filing steps
+5. Official government resources
 
-USER QUESTION:
-{query}
-
-Explain relevant consumer rights and legal remedies.
-Never invent laws or sections.
+Never invent legal provisions.
+If supporting evidence is missing,
+state that clearly.
 """
 
    
