@@ -697,7 +697,7 @@ if st.session_state.active_page == "Home":
         render_html(
             f"""
             <div class="detail-panel">
-                <h3>⚙️ Project Details</h3>
+                <h3> Project Details</h3>
                 <p>
                     📚 Legal Documents: 40<br>
                     🧩 Processed Chunks: {len(chunks):,}<br>
@@ -715,7 +715,7 @@ if st.session_state.active_page == "Home":
     # 13. KEY FEATURES
     # ========================================================
 
-    render_html('<div class="section-heading">✨ Key Features</div>')
+    render_html('<div class="section-heading"> Key Features</div>')
     features = [
         ("⚖️", "Legal Guidance", "Understand consumer laws through simple explanations."),
         ("🛡️", "Consumer Protection", "Explore guidance for refunds, defective products and unfair practices."),
