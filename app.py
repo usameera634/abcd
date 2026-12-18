@@ -806,30 +806,33 @@ with col2:
 
 # ===== PROFESSIONAL CHAT DESIGN =====
 
-st.markdown("""
-<style>
+# ===== PROFESSIONAL CHAT DESIGN =====
 
-.stApp {
-    background-color: #F8F9FF !important;
-}
+st.markdown(
+    """
+    <style>
+    .stApp {
+        background-color: #F8F9FF !important;
+    }
 
-[data-testid="stChatMessage"] {
-    background-color: #FFFFFF !important;
-    border: 1px solid #E5E7EB !important;
-    border-radius: 16px !important;
-    padding: 18px !important;
-    margin-bottom: 15px !important;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-}
+    [data-testid="stChatMessage"] {
+        background-color: #FFFFFF !important;
+        border: 1px solid #E5E7EB !important;
+        border-radius: 16px !important;
+        padding: 18px !important;
+        margin-bottom: 15px !important;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
 
-[data-testid="stChatMessage"] p {
-    color: #1F2937 !important;
-    font-size: 16px !important;
-    line-height: 1.7 !important;
-}
-
-</style>
-""", unsafe_allow_html=True)
+    [data-testid="stChatMessage"] p {
+        color: #1F2937 !important;
+        font-size: 16px !important;
+        line-height: 1.7 !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
 for message in st.session_state.messages:
         with st.chat_message(message["role"]):
             st.markdown(message["content"])
