@@ -804,47 +804,28 @@ with col2:
 
     # ===== NEW PROFESSIONAL CHAT DESIGN =====
 
+# ===== PROFESSIONAL CHAT DESIGN =====
+
 st.markdown("""
 <style>
 
-/* Main background */
 .stApp {
     background-color: #F8F9FF !important;
 }
 
-/* Chat message appearance */
 [data-testid="stChatMessage"] {
     background-color: #FFFFFF !important;
-    border: solid #E5E7EB !important;
-    border-radius: !important;
-    padding: !important;
-    margin-bottom: !important;
+    border: 1px solid #E5E7EB !important;
+    border-radius: 16px !important;
+    padding: 18px !important;
+    margin-bottom: 15px !important;
     box-shadow: 0 4px 12px rgba(0,0,0,0.05);
 }
 
-/* Chat text */
 [data-testid="stChatMessage"] p {
     color: #1F2937 !important;
     font-size: 16px !important;
     line-height: 1.7 !important;
-}
-
-/* Legal sources */
-[data-testid="stExpander"] {
-    background-color: #FFFFFF !important;
-    border: 1px solid #DDD6FE !important;
-    border-radius: 12px !important;
-}
-
-/* Legal source text */
-[data-testid="stExpander"] p,
-[data-testid="stExpander"] summary {
-    color: #1F2937 !important;
-}
-
-/* Centered content */
-.block-container {
-    max-width: 1100px;
 }
 
 </style>
