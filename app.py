@@ -791,7 +791,7 @@ st.session_state.selected_question = None
 
 query = chat_query or queued_query
 
-    query = chat_query or queued_query
+   
 
     # ========================================================
     # 16. PROCESS USER QUESTION
