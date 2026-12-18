@@ -705,19 +705,60 @@ if st.session_state.active_page == "Home":
     # 14. EXPLORE CONSUMER QUESTIONS
     # ========================================================
 
-    render_html('<div class="section-heading">💡 Explore Consumer Questions</div>')
-    sample_questions = [
-        "I bought a defective smartphone online. Can I get a refund?",
-        "A website added a paid protection plan without permission. Is this legal?",
-        "My online order was never delivered. What can I do?",
-        "I received a different product from what I ordered. What are my rights?",
-    ]
-    sample_cols = st.columns(2)
-    for i, sample in enumerate(sample_questions):
-        with sample_cols[i % 2]:
-            if st.button(sample, key=f"sample_{i}", use_container_width=True):
-                st.session_state.selected_question = sample
-                st.rerun()
+    # ==========================================
+# CLICKABLE CONSUMER QUESTIONS
+# ==========================================
+
+st.markdown("## 💡 Explore Consumer Questions")
+
+if "selected_question" not in st.session_state:
+    st.session_state.selected_question = None
+
+def select_question(question):
+    st.session_state.selected_question = question
+
+questions = [
+    "I bought a defective smartphone online. Can I get a refund?",
+    "A website added a paid protection plan without permission. Is this legal?",
+    "My online order was never delivered. What can I do?",
+    "I received a different product from what I ordered. What are my rights?"
+]
+
+col1, col2 = st.columns(2)
+
+with col1:
+    st.button(
+        questions[0],
+        key="question_1",
+        use_container_width=True,
+        on_click=select_question,
+        args=(questions[0],)
+    )
+
+    st.button(
+        questions[2],
+        key="question_3",
+        use_container_width=True,
+        on_click=select_question,
+        args=(questions[2],)
+    )
+
+with col2:
+    st.button(
+        questions[1],
+        key="question_2",
+        use_container_width=True,
+        on_click=select_question,
+        args=(questions[1],)
+    )
+
+    st.button(
+        questions[3],
+        key="question_4",
+        use_container_width=True,
+        on_click=select_question,
+        args=(questions[3],)
+    )
 
     # ========================================================
     # 15. CHAT ASSISTANT
