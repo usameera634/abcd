@@ -727,7 +727,54 @@ if st.session_state.active_page == "Home":
     render_html('<div class="section-heading">💬 Ask Your Consumer Rights Assistant</div>')
     st.caption("Your questions are answered using retrieved legal documents.")
 
-    for message in st.session_state.messages:
+    # ===== NEW PROFESSIONAL CHAT DESIGN =====
+
+st.markdown("""
+<style>
+
+/* Main background */
+.stApp {
+    background-color: #F8F9FF !important;
+}
+
+/* Chat message appearance */
+[data-testid="stChatMessage"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #E5E7EB !important;
+    border-radius: 16px !important;
+    padding: 18px !important;
+    margin-bottom: 15px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Chat text */
+[data-testid="stChatMessage"] p {
+    color: #1F2937 !important;
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+}
+
+/* Legal sources */
+[data-testid="stExpander"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #DDD6FE !important;
+    border-radius: 12px !important;
+}
+
+/* Legal source text */
+[data-testid="stExpander"] p,
+[data-testid="stExpander"] summary {
+    color: #1F2937 !important;
+}
+
+/* Centered content */
+.block-container {
+    max-width: 1100px;
+}
+
+</style>
+""", unsafe_allow_html=True)
+for message in st.session_state.messages:
         with st.chat_message(message["role"]):
             st.markdown(message["content"])
             sources = message.get("sources") or []
@@ -739,7 +786,9 @@ if st.session_state.active_page == "Home":
                         st.write(result["text"][:1200])
                         st.divider()
 
-    chat_query = st.chat_input("Describe your consumer problem here...")
+    chat_query = st.chat_input(
+    "💬 Ask about refunds, online fraud, defective products, or consumer rights..."
+)
     queued_query = st.session_state.selected_question
     st.session_state.selected_question = None
 
