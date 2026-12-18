@@ -797,7 +797,7 @@ query = chat_query or queued_query
     # 16. PROCESS USER QUESTION
     # ========================================================
 
-    if query:
+if query:
         st.session_state.messages.append({"role": "user", "content": query})
         with st.chat_message("user"):
             st.markdown(query)
